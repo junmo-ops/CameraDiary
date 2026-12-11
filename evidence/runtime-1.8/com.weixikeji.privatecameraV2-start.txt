@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.weixikeji.privatecameraV2/com.weixikeji.privatecamera.DefaultEntry }
+Status: ok
+LaunchState: COLD
+Activity: com.weixikeji.privatecameraV2/com.weixikeji.privatecamera.activity.SplashActivity
+TotalTime: 539
+WaitTime: 541
+Complete

@@ -1,0 +1,8 @@
+{
+  "target": "com.weixikeji.privatecameraV2",
+  "surface": "consent_prompt",
+  "packages": {
+    "com.weixikeji.privatecameraV2": 13
+  },
+  "node_count": 13
+}

@@ -1,0 +1,8 @@
+{
+  "target": "local.cameradiary",
+  "surface": "home",
+  "packages": {
+    "local.cameradiary": 19
+  },
+  "node_count": 19
+}

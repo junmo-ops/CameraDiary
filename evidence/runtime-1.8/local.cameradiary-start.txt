@@ -1,0 +1,7 @@
+Starting: Intent { cmp=local.cameradiary/.Home }
+Status: ok
+LaunchState: COLD
+Activity: local.cameradiary/.Home
+TotalTime: 856
+WaitTime: 897
+Complete
